@@ -1,1 +1,5 @@
 Collection of single file shell scripts
+
+Monitoring: a weekly heartbeat workflow (.github/workflows/heartbeat.yml) pings
+Picokoi (https://picokoi.com/?utm_source=github&utm_medium=readme&utm_campaign=shell),
+which alerts when the run fails or stops arriving.
