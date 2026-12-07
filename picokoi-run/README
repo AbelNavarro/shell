@@ -1,0 +1,19 @@
+picokoi-run - run a command and tell Picokoi how it went
+
+Wraps a cron job, backup or sync: a success ping when the command exits 0,
+a /fail ping otherwise. Picokoi (https://picokoi.com) then alerts by email,
+Slack, Discord, Teams, Telegram or webhook when the job fails, or when it
+stops running at all and no ping arrives on schedule.
+
+Create a check and copy its ping URL at https://picokoi.com, or without an
+account:
+
+    curl -sS https://picokoi.com/v1/trial/checks -d '{"name":"backup","cron":"0 3 * * *"}'
+
+Crontab:
+
+    PICOKOI_PING_URL=https://ping.picokoi.com/<token>
+    0 3 * * * /usr/local/bin/picokoi-run.sh /usr/local/bin/backup.sh
+
+The exit status is the command's own, so the wrapper drops into existing
+scripts. Keep the ping URL secret: anyone who has it can ping the check.
