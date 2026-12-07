@@ -1,1 +1,5 @@
-Collection of single file shell scripts
+
+
+CI notifications: failed CI builds are reported to Picokoi
+(https://picokoi.com/?utm_source=github&utm_medium=readme&utm_campaign=shell)
+as events by picokoi-ping-action (https://github.com/AbelNavarro/picokoi-ping-action).
